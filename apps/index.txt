@@ -29,3 +29,4 @@ arrow-maze-zig-arrow
 keeplock
 fruit-match-puzzle
 gem-blast-match-3
+spacetidy

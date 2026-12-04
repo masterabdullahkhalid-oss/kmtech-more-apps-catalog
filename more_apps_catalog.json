@@ -185,6 +185,17 @@
                      "enabled":  true,
                      "iconUrl":  "https://cdn.jsdelivr.net/gh/masterabdullahkhalid-oss/kmtech-more-apps-catalog@main/apps/all-video-downloader/icon.png",
                      "iconKey":  "catalog_all_video_downloader"
+                 },
+                 {
+                     "title":  "SpaceTidy: Phone Cleaner",
+                     "description":  "Find app leftovers, caches and duplicates to free up space.",
+                     "packageName":  "com.kmtech.spacetidy",
+                     "playStoreUrl":  "https://play.google.com/store/apps/details?id=com.kmtech.spacetidy",
+                     "status":  "closed_testing",
+                     "featured":  false,
+                     "enabled":  true,
+                     "iconUrl":  "https://cdn.jsdelivr.net/gh/masterabdullahkhalid-oss/kmtech-more-apps-catalog@main/apps/spacetidy/icon.png",
+                     "iconKey":  "catalog_spacetidy"
                  }
              ]
 }

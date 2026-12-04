@@ -1,0 +1,8 @@
+title=SpaceTidy: Phone Cleaner
+description=Find app leftovers, caches and duplicates to free up space.
+packageName=com.kmtech.spacetidy
+playStoreUrl=https://play.google.com/store/apps/details?id=com.kmtech.spacetidy
+status=closed_testing
+featured=false
+enabled=true
+iconKey=catalog_spacetidy
