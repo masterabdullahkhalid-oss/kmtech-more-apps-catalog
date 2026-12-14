@@ -1,201 +1,271 @@
 ﻿{
-    "version":  2,
-    "updatedAt":  "2026-11-25",
-    "developerPageUrl":  "https://play.google.com/store/apps/developer?id=Khalid+Mustafa+Tech",
-    "source":  "synced-from-apps-folders",
-    "apps":  [
-                 {
-                     "title":  "AllDocs – PDF \u0026 File Toolkit",
-                     "description":  "All-in-one document toolkit: images to PDF, scan, OCR text extraction, compress, merge, split and convert files.",
-                     "packageName":  "km.tech.alldocs",
-                     "playStoreUrl":  "https://play.google.com/store/apps/details?id=km.tech.alldocs",
-                     "status":  "production",
-                     "featured":  true,
-                     "enabled":  true,
-                     "iconUrl":  "https://cdn.jsdelivr.net/gh/masterabdullahkhalid-oss/kmtech-more-apps-catalog@main/apps/image-to-pdf/icon.png",
-                     "iconKey":  "catalog_image_to_pdf_converter_ocr"
-                 },
-                 {
-                     "title":  "Arrow Game: Maze Escape Puzzle",
-                     "description":  "Relaxing arrow maze puzzles - tap arrows, solve logic grids, and clear every board.",
-                     "packageName":  "com.kmtech.arrows",
-                     "playStoreUrl":  "https://play.google.com/store/apps/details?id=com.kmtech.arrows",
-                     "status":  "production",
-                     "featured":  false,
-                     "enabled":  true,
-                     "iconUrl":  "https://cdn.jsdelivr.net/gh/masterabdullahkhalid-oss/kmtech-more-apps-catalog@main/apps/arrow-game/icon.png",
-                     "iconKey":  "catalog_arrow_game"
-                 },
-                 {
-                     "title":  "Barcode Scanner QR Code Reader",
-                     "description":  "Scan QR codes and barcodes quickly with a clean camera UI.",
-                     "packageName":  "com.barcodescanner.qrcodereaders",
-                     "playStoreUrl":  "https://play.google.com/store/apps/details?id=com.barcodescanner.qrcodereaders",
-                     "status":  "production",
-                     "featured":  false,
-                     "enabled":  true,
-                     "iconUrl":  "https://cdn.jsdelivr.net/gh/masterabdullahkhalid-oss/kmtech-more-apps-catalog@main/apps/barcode-scanner/icon.png",
-                     "iconKey":  "catalog_barcode_scanner_qr"
-                 },
-                 {
-                     "title":  "Video Splitter \u0026 Cutter 360",
-                     "description":  "Split and cut videos with precision for status and sharing.",
-                     "packageName":  "com.km.videosplitter360",
-                     "playStoreUrl":  "https://play.google.com/store/apps/details?id=com.km.videosplitter360",
-                     "status":  "production",
-                     "featured":  false,
-                     "enabled":  true,
-                     "iconUrl":  "https://cdn.jsdelivr.net/gh/masterabdullahkhalid-oss/kmtech-more-apps-catalog@main/apps/video-splitter-360/icon.png",
-                     "iconKey":  "catalog_video_splitter_cutter_360"
-                 },
-                 {
-                     "title":  "Video to MP3 Converter",
-                     "description":  "Extract high-quality MP3 audio from your video files.",
-                     "packageName":  "com.km.audioextractor360",
-                     "playStoreUrl":  "https://play.google.com/store/apps/details?id=com.km.audioextractor360",
-                     "status":  "production",
-                     "featured":  false,
-                     "enabled":  true,
-                     "iconUrl":  "https://cdn.jsdelivr.net/gh/masterabdullahkhalid-oss/kmtech-more-apps-catalog@main/apps/video-to-mp3/icon.png",
-                     "iconKey":  "catalog_video_to_mp3_converter"
-                 },
-                 {
-                     "title":  "Eyecon 360 - WA Click to Chat",
-                     "description":  "Message WhatsApp numbers without saving contacts.",
-                     "packageName":  "com.km.eyecon360",
-                     "playStoreUrl":  "https://play.google.com/store/apps/details?id=com.km.eyecon360",
-                     "status":  "production",
-                     "featured":  false,
-                     "enabled":  true,
-                     "iconUrl":  "https://cdn.jsdelivr.net/gh/masterabdullahkhalid-oss/kmtech-more-apps-catalog@main/apps/eyecon-360/icon.png",
-                     "iconKey":  "catalog_eyecon_360_wa_click_to_chat"
-                 },
-                 {
-                     "title":  "Eyecon Status Saver 360",
-                     "description":  "Save and manage WhatsApp \u0026 Business statuses in one place.",
-                     "packageName":  "com.km.statussaver360",
-                     "playStoreUrl":  "https://play.google.com/store/apps/details?id=com.km.statussaver360",
-                     "status":  "production",
-                     "featured":  false,
-                     "enabled":  true,
-                     "iconUrl":  "https://cdn.jsdelivr.net/gh/masterabdullahkhalid-oss/kmtech-more-apps-catalog@main/apps/eyecon-status-saver-360/icon.png",
-                     "iconKey":  "catalog_eyecon_status_saver_360"
-                 },
-                 {
-                     "title":  "Flashlight Torch Light \u0026 Alert",
-                     "description":  "Torch, strobe, SOS, alerts, and smart flashlight controls.",
-                     "packageName":  "com.km.clicktoglowblink",
-                     "playStoreUrl":  "https://play.google.com/store/apps/details?id=com.km.clicktoglowblink",
-                     "status":  "production",
-                     "featured":  false,
-                     "enabled":  true,
-                     "iconUrl":  "https://cdn.jsdelivr.net/gh/masterabdullahkhalid-oss/kmtech-more-apps-catalog@main/apps/flashlight-alert/icon.png",
-                     "iconKey":  "catalog_flashlight_torch_light_alert"
-                 },
-                 {
-                     "title":  "LedgerX 360",
-                     "description":  "Simple money tracking and ledger for everyday accounts.",
-                     "packageName":  "com.ledgerx360",
-                     "playStoreUrl":  "https://play.google.com/store/apps/details?id=com.ledgerx360\u0026hl=en",
-                     "status":  "production",
-                     "featured":  false,
-                     "enabled":  true,
-                     "iconUrl":  "https://cdn.jsdelivr.net/gh/masterabdullahkhalid-oss/kmtech-more-apps-catalog@main/apps/ledger-x-360/icon.png"
-                 },
-                 {
-                     "title":  "Noteora Notes",
-                     "description":  "Clean notes app for quick capture, labels, and organization.",
-                     "packageName":  "com.km.noteora",
-                     "playStoreUrl":  "https://play.google.com/store/apps/details?id=com.km.noteora\u0026hl=en",
-                     "status":  "production",
-                     "featured":  false,
-                     "enabled":  true,
-                     "iconUrl":  "https://cdn.jsdelivr.net/gh/masterabdullahkhalid-oss/kmtech-more-apps-catalog@main/apps/noteora-notes/icon.png"
-                 },
-                 {
-                     "title":  "Sink Hole - Teeter Tilt Maze",
-                     "description":  "Tilt maze puzzle - guide the ball and avoid the sink hole.",
-                     "packageName":  "com.sinkhole.teeter",
-                     "playStoreUrl":  "https://play.google.com/store/apps/details?id=com.sinkhole.teeter\u0026hl=en",
-                     "status":  "production",
-                     "featured":  false,
-                     "enabled":  true,
-                     "iconUrl":  "https://cdn.jsdelivr.net/gh/masterabdullahkhalid-oss/kmtech-more-apps-catalog@main/apps/sink-hole-teeter/icon.png"
-                 },
-                 {
-                     "title":  "TalkKeep - Call Recorder",
-                     "description":  "Record and manage calls with a simple, reliable recorder.",
-                     "packageName":  "com.khalidmustafatech.talkkeep",
-                     "playStoreUrl":  "https://play.google.com/store/apps/details?id=com.khalidmustafatech.talkkeep",
-                     "status":  "production",
-                     "featured":  false,
-                     "enabled":  true,
-                     "iconUrl":  "https://cdn.jsdelivr.net/gh/masterabdullahkhalid-oss/kmtech-more-apps-catalog@main/apps/talkkeep-call-recorder/icon.png"
-                 },
-                 {
-                     "title":  "Voice Reader AI Text to Audio",
-                     "description":  "Turn text into natural speech with AI voices.",
-                     "packageName":  "com.Kmtech.voicereaderai",
-                     "playStoreUrl":  "https://play.google.com/store/apps/details?id=com.Kmtech.voicereaderai",
-                     "status":  "closed_testing",
-                     "featured":  false,
-                     "enabled":  true,
-                     "iconUrl":  "https://cdn.jsdelivr.net/gh/masterabdullahkhalid-oss/kmtech-more-apps-catalog@main/apps/voice-reader-ai/icon.png"
-                 },
-                 {
-                     "title":  "KeepLock – App Lock \u0026 Privacy",
-                     "description":  "Lock any app with PIN, pattern, password or fingerprint. Intruder selfie, hide notifications and anti-uninstall protection.",
-                     "packageName":  "com.kmtech.keeplock",
-                     "playStoreUrl":  "https://play.google.com/store/apps/details?id=com.kmtech.keeplock",
-                     "status":  "closed_testing",
-                     "featured":  false,
-                     "enabled":  true,
-                     "iconUrl":  "https://cdn.jsdelivr.net/gh/masterabdullahkhalid-oss/kmtech-more-apps-catalog@main/apps/keeplock/icon.png",
-                     "iconKey":  "catalog_keeplock"
-                 },
-                 {
-                     "title":  "Fruit Match Puzzle-Juicy Match",
-                     "description":  "Juicy match-3 fruit puzzle - swap, match and blast colorful fruits.",
-                     "packageName":  "com.kmtech.fruitmatchpuzzle",
-                     "playStoreUrl":  "https://play.google.com/store/apps/details?id=com.kmtech.fruitmatchpuzzle",
-                     "status":  "closed_testing",
-                     "featured":  false,
-                     "enabled":  true,
-                     "iconUrl":  "https://cdn.jsdelivr.net/gh/masterabdullahkhalid-oss/kmtech-more-apps-catalog@main/apps/fruit-match-puzzle/icon.png",
-                     "iconKey":  "catalog_fruit_match_puzzle"
-                 },
-                 {
-                     "title":  "Gem Blast Match 3",
-                     "description":  "Blast gems and fruits in a bright, fun match-3 adventure.",
-                     "packageName":  "com.kmtech.gemblast",
-                     "playStoreUrl":  "https://play.google.com/store/apps/details?id=com.kmtech.gemblast",
-                     "status":  "closed_testing",
-                     "featured":  false,
-                     "enabled":  true,
-                     "iconUrl":  "https://cdn.jsdelivr.net/gh/masterabdullahkhalid-oss/kmtech-more-apps-catalog@main/apps/gem-blast-match-3/icon.png",
-                     "iconKey":  "catalog_gem_blast_match_3"
-                 },
-                 {
-                     "title":  "All Video Downloader \u0026 Saver",
-                     "description":  "One app to download videos from TikTok, Instagram, Facebook, X, Reddit and more.",
-                     "packageName":  "com.kmtech.allvideodownloader",
-                     "playStoreUrl":  "https://play.google.com/store/apps/details?id=com.kmtech.allvideodownloader",
-                     "status":  "production",
-                     "featured":  false,
-                     "enabled":  true,
-                     "iconUrl":  "https://cdn.jsdelivr.net/gh/masterabdullahkhalid-oss/kmtech-more-apps-catalog@main/apps/all-video-downloader/icon.png",
-                     "iconKey":  "catalog_all_video_downloader"
-                 },
-                 {
-                     "title":  "SpaceTidy: Phone Cleaner",
-                     "description":  "Find app leftovers, caches and duplicates to free up space.",
-                     "packageName":  "com.kmtech.spacetidy",
-                     "playStoreUrl":  "https://play.google.com/store/apps/details?id=com.kmtech.spacetidy",
-                     "status":  "closed_testing",
-                     "featured":  false,
-                     "enabled":  true,
-                     "iconUrl":  "https://cdn.jsdelivr.net/gh/masterabdullahkhalid-oss/kmtech-more-apps-catalog@main/apps/spacetidy/icon.png",
-                     "iconKey":  "catalog_spacetidy"
-                 }
-             ]
+    "version": 2,
+    "updatedAt": "2026-12-14",
+    "developerPageUrl": "https://play.google.com/store/apps/developer?id=Khalid+Mustafa+Tech",
+    "source": "synced-from-apps-folders",
+    "apps": [
+        {
+            "title": "AllDocs \u2013 PDF & File Toolkit",
+            "description": "All-in-one document toolkit: images to PDF, scan, OCR text extraction, compress, merge, split and convert files.",
+            "packageName": "km.tech.alldocs",
+            "playStoreUrl": "https://play.google.com/store/apps/details?id=km.tech.alldocs",
+            "status": "production",
+            "featured": true,
+            "enabled": true,
+            "iconUrl": "https://cdn.jsdelivr.net/gh/masterabdullahkhalid-oss/kmtech-more-apps-catalog@main/apps/image-to-pdf/icon.png",
+            "iconKey": "catalog_image_to_pdf_converter_ocr"
+        },
+        {
+            "title": "Arrow Game: Maze Escape Puzzle",
+            "description": "Relaxing arrow maze puzzles - tap arrows, solve logic grids, and clear every board.",
+            "packageName": "com.kmtech.arrows",
+            "playStoreUrl": "https://play.google.com/store/apps/details?id=com.kmtech.arrows",
+            "status": "production",
+            "featured": false,
+            "enabled": true,
+            "iconUrl": "https://cdn.jsdelivr.net/gh/masterabdullahkhalid-oss/kmtech-more-apps-catalog@main/apps/arrow-game/icon.png",
+            "iconKey": "catalog_arrow_game"
+        },
+        {
+            "title": "Barcode Scanner QR Code Reader",
+            "description": "Scan QR codes and barcodes quickly with a clean camera UI.",
+            "packageName": "com.barcodescanner.qrcodereaders",
+            "playStoreUrl": "https://play.google.com/store/apps/details?id=com.barcodescanner.qrcodereaders",
+            "status": "production",
+            "featured": false,
+            "enabled": true,
+            "iconUrl": "https://cdn.jsdelivr.net/gh/masterabdullahkhalid-oss/kmtech-more-apps-catalog@main/apps/barcode-scanner/icon.png",
+            "iconKey": "catalog_barcode_scanner_qr"
+        },
+        {
+            "title": "Video Splitter & Cutter 360",
+            "description": "Split and cut videos with precision for status and sharing.",
+            "packageName": "com.km.videosplitter360",
+            "playStoreUrl": "https://play.google.com/store/apps/details?id=com.km.videosplitter360",
+            "status": "production",
+            "featured": false,
+            "enabled": true,
+            "iconUrl": "https://cdn.jsdelivr.net/gh/masterabdullahkhalid-oss/kmtech-more-apps-catalog@main/apps/video-splitter-360/icon.png",
+            "iconKey": "catalog_video_splitter_cutter_360"
+        },
+        {
+            "title": "Video to MP3 Converter",
+            "description": "Extract high-quality MP3 audio from your video files.",
+            "packageName": "com.km.audioextractor360",
+            "playStoreUrl": "https://play.google.com/store/apps/details?id=com.km.audioextractor360",
+            "status": "production",
+            "featured": false,
+            "enabled": true,
+            "iconUrl": "https://cdn.jsdelivr.net/gh/masterabdullahkhalid-oss/kmtech-more-apps-catalog@main/apps/video-to-mp3/icon.png",
+            "iconKey": "catalog_video_to_mp3_converter"
+        },
+        {
+            "title": "Eyecon 360 - WA Click to Chat",
+            "description": "Message WhatsApp numbers without saving contacts.",
+            "packageName": "com.km.eyecon360",
+            "playStoreUrl": "https://play.google.com/store/apps/details?id=com.km.eyecon360",
+            "status": "production",
+            "featured": false,
+            "enabled": true,
+            "iconUrl": "https://cdn.jsdelivr.net/gh/masterabdullahkhalid-oss/kmtech-more-apps-catalog@main/apps/eyecon-360/icon.png",
+            "iconKey": "catalog_eyecon_360_wa_click_to_chat"
+        },
+        {
+            "title": "Eyecon Status Saver 360",
+            "description": "Save and manage WhatsApp & Business statuses in one place.",
+            "packageName": "com.km.statussaver360",
+            "playStoreUrl": "https://play.google.com/store/apps/details?id=com.km.statussaver360",
+            "status": "production",
+            "featured": false,
+            "enabled": true,
+            "iconUrl": "https://cdn.jsdelivr.net/gh/masterabdullahkhalid-oss/kmtech-more-apps-catalog@main/apps/eyecon-status-saver-360/icon.png",
+            "iconKey": "catalog_eyecon_status_saver_360"
+        },
+        {
+            "title": "Flashlight Torch Light & Alert",
+            "description": "Torch, strobe, SOS, alerts, and smart flashlight controls.",
+            "packageName": "com.km.clicktoglowblink",
+            "playStoreUrl": "https://play.google.com/store/apps/details?id=com.km.clicktoglowblink",
+            "status": "production",
+            "featured": false,
+            "enabled": true,
+            "iconUrl": "https://cdn.jsdelivr.net/gh/masterabdullahkhalid-oss/kmtech-more-apps-catalog@main/apps/flashlight-alert/icon.png",
+            "iconKey": "catalog_flashlight_torch_light_alert"
+        },
+        {
+            "title": "LedgerX 360",
+            "description": "Simple money tracking and ledger for everyday accounts.",
+            "packageName": "com.ledgerx360",
+            "playStoreUrl": "https://play.google.com/store/apps/details?id=com.ledgerx360&hl=en",
+            "status": "production",
+            "featured": false,
+            "enabled": true,
+            "iconUrl": "https://cdn.jsdelivr.net/gh/masterabdullahkhalid-oss/kmtech-more-apps-catalog@main/apps/ledger-x-360/icon.png"
+        },
+        {
+            "title": "Noteora Notes",
+            "description": "Clean notes app for quick capture, labels, and organization.",
+            "packageName": "com.km.noteora",
+            "playStoreUrl": "https://play.google.com/store/apps/details?id=com.km.noteora&hl=en",
+            "status": "production",
+            "featured": false,
+            "enabled": true,
+            "iconUrl": "https://cdn.jsdelivr.net/gh/masterabdullahkhalid-oss/kmtech-more-apps-catalog@main/apps/noteora-notes/icon.png"
+        },
+        {
+            "title": "Sink Hole - Teeter Tilt Maze",
+            "description": "Tilt maze puzzle - guide the ball and avoid the sink hole.",
+            "packageName": "com.sinkhole.teeter",
+            "playStoreUrl": "https://play.google.com/store/apps/details?id=com.sinkhole.teeter&hl=en",
+            "status": "production",
+            "featured": false,
+            "enabled": true,
+            "iconUrl": "https://cdn.jsdelivr.net/gh/masterabdullahkhalid-oss/kmtech-more-apps-catalog@main/apps/sink-hole-teeter/icon.png"
+        },
+        {
+            "title": "TalkKeep - Call Recorder",
+            "description": "Record and manage calls with a simple, reliable recorder.",
+            "packageName": "com.khalidmustafatech.talkkeep",
+            "playStoreUrl": "https://play.google.com/store/apps/details?id=com.khalidmustafatech.talkkeep",
+            "status": "production",
+            "featured": false,
+            "enabled": true,
+            "iconUrl": "https://cdn.jsdelivr.net/gh/masterabdullahkhalid-oss/kmtech-more-apps-catalog@main/apps/talkkeep-call-recorder/icon.png"
+        },
+        {
+            "title": "Voice Reader AI Text to Audio",
+            "description": "Turn text into natural speech with AI voices.",
+            "packageName": "com.Kmtech.voicereaderai",
+            "playStoreUrl": "https://play.google.com/store/apps/details?id=com.Kmtech.voicereaderai",
+            "status": "closed_testing",
+            "featured": false,
+            "enabled": true,
+            "iconUrl": "https://cdn.jsdelivr.net/gh/masterabdullahkhalid-oss/kmtech-more-apps-catalog@main/apps/voice-reader-ai/icon.png"
+        },
+        {
+            "title": "KeepLock \u2013 App Lock & Privacy",
+            "description": "Lock any app with PIN, pattern, password or fingerprint. Intruder selfie, hide notifications and anti-uninstall protection.",
+            "packageName": "com.kmtech.keeplock",
+            "playStoreUrl": "https://play.google.com/store/apps/details?id=com.kmtech.keeplock",
+            "status": "closed_testing",
+            "featured": false,
+            "enabled": true,
+            "iconUrl": "https://cdn.jsdelivr.net/gh/masterabdullahkhalid-oss/kmtech-more-apps-catalog@main/apps/keeplock/icon.png",
+            "iconKey": "catalog_keeplock"
+        },
+        {
+            "title": "Fruit Match Puzzle-Juicy Match",
+            "description": "Juicy match-3 fruit puzzle - swap, match and blast colorful fruits.",
+            "packageName": "com.kmtech.fruitmatchpuzzle",
+            "playStoreUrl": "https://play.google.com/store/apps/details?id=com.kmtech.fruitmatchpuzzle",
+            "status": "closed_testing",
+            "featured": false,
+            "enabled": true,
+            "iconUrl": "https://cdn.jsdelivr.net/gh/masterabdullahkhalid-oss/kmtech-more-apps-catalog@main/apps/fruit-match-puzzle/icon.png",
+            "iconKey": "catalog_fruit_match_puzzle"
+        },
+        {
+            "title": "Gem Blast Match 3",
+            "description": "Blast gems and fruits in a bright, fun match-3 adventure.",
+            "packageName": "com.kmtech.gemblast",
+            "playStoreUrl": "https://play.google.com/store/apps/details?id=com.kmtech.gemblast",
+            "status": "closed_testing",
+            "featured": false,
+            "enabled": true,
+            "iconUrl": "https://cdn.jsdelivr.net/gh/masterabdullahkhalid-oss/kmtech-more-apps-catalog@main/apps/gem-blast-match-3/icon.png",
+            "iconKey": "catalog_gem_blast_match_3"
+        },
+        {
+            "title": "All Video Downloader & Saver",
+            "description": "One app to download videos from TikTok, Instagram, Facebook, X, Reddit and more.",
+            "packageName": "com.kmtech.allvideodownloader",
+            "playStoreUrl": "https://play.google.com/store/apps/details?id=com.kmtech.allvideodownloader",
+            "status": "production",
+            "featured": false,
+            "enabled": true,
+            "iconUrl": "https://cdn.jsdelivr.net/gh/masterabdullahkhalid-oss/kmtech-more-apps-catalog@main/apps/all-video-downloader/icon.png",
+            "iconKey": "catalog_all_video_downloader"
+        },
+        {
+            "title": "SpaceTidy: Phone Cleaner",
+            "description": "Find app leftovers, caches and duplicates to free up space.",
+            "packageName": "com.kmtech.spacetidy",
+            "playStoreUrl": "https://play.google.com/store/apps/details?id=com.kmtech.spacetidy",
+            "status": "closed_testing",
+            "featured": false,
+            "enabled": true,
+            "iconUrl": "https://cdn.jsdelivr.net/gh/masterabdullahkhalid-oss/kmtech-more-apps-catalog@main/apps/spacetidy/icon.png",
+            "iconKey": "catalog_spacetidy"
+        },
+        {
+            "title": "VidGrab \u2013 Video Downloader",
+            "description": "Download & save TikTok videos without watermark, fast and in HD.",
+            "packageName": "com.kmtech.vidgrab",
+            "playStoreUrl": "https://play.google.com/store/apps/details?id=com.kmtech.vidgrab",
+            "status": "production",
+            "featured": false,
+            "enabled": true,
+            "iconUrl": "https://cdn.jsdelivr.net/gh/masterabdullahkhalid-oss/kmtech-more-apps-catalog@main/apps/vidgrab/icon.png"
+        },
+        {
+            "title": "FeedGrab \u2013 Video Downloader",
+            "description": "Download & save Facebook videos and reels in high quality.",
+            "packageName": "com.kmtech.feedgrab",
+            "playStoreUrl": "https://play.google.com/store/apps/details?id=com.kmtech.feedgrab",
+            "status": "production",
+            "featured": false,
+            "enabled": true,
+            "iconUrl": "https://cdn.jsdelivr.net/gh/masterabdullahkhalid-oss/kmtech-more-apps-catalog@main/apps/feedgrab/icon.png"
+        },
+        {
+            "title": "ReelGrab \u2013 Reels & Video Saver",
+            "description": "Save Instagram reels, videos and photos quickly.",
+            "packageName": "com.kmtech.reelgrab",
+            "playStoreUrl": "https://play.google.com/store/apps/details?id=com.kmtech.reelgrab",
+            "status": "production",
+            "featured": false,
+            "enabled": true,
+            "iconUrl": "https://cdn.jsdelivr.net/gh/masterabdullahkhalid-oss/kmtech-more-apps-catalog@main/apps/reelgrab/icon.png"
+        },
+        {
+            "title": "LikSaver Video Downloader",
+            "description": "Save Likee videos without watermark in high quality.",
+            "packageName": "com.kmtech.liksaver",
+            "playStoreUrl": "https://play.google.com/store/apps/details?id=com.kmtech.liksaver",
+            "status": "production",
+            "featured": false,
+            "enabled": true,
+            "iconUrl": "https://cdn.jsdelivr.net/gh/masterabdullahkhalid-oss/kmtech-more-apps-catalog@main/apps/liksaver/icon.png"
+        },
+        {
+            "title": "Status Saver - Download Share",
+            "description": "Save WhatsApp statuses \u2014 photos and videos \u2014 and share them easily.",
+            "packageName": "com.kmtech.statussaver",
+            "playStoreUrl": "https://play.google.com/store/apps/details?id=com.kmtech.statussaver",
+            "status": "production",
+            "featured": false,
+            "enabled": true,
+            "iconUrl": "https://cdn.jsdelivr.net/gh/masterabdullahkhalid-oss/kmtech-more-apps-catalog@main/apps/status-saver/icon.png"
+        },
+        {
+            "title": "Arrow Maze - Zig Arrow",
+            "description": "Tap the right arrows in order to clear every zig-zag maze board.",
+            "packageName": "com.kmtech.arrowmaze",
+            "playStoreUrl": "https://play.google.com/store/apps/details?id=com.kmtech.arrowmaze",
+            "status": "production",
+            "featured": false,
+            "enabled": true,
+            "iconUrl": "https://cdn.jsdelivr.net/gh/masterabdullahkhalid-oss/kmtech-more-apps-catalog@main/apps/arrow-maze-zig-arrow/icon.png"
+        },
+        {
+            "title": "Water Sort Puzzle",
+            "description": "Relaxing water sort puzzle - pour and sort the colors until every glass matches.",
+            "packageName": "com.kmtech.watersort",
+            "playStoreUrl": "https://play.google.com/store/apps/details?id=com.kmtech.watersort",
+            "status": "production",
+            "featured": false,
+            "enabled": true,
+            "iconUrl": "https://cdn.jsdelivr.net/gh/masterabdullahkhalid-oss/kmtech-more-apps-catalog@main/apps/water-sort/icon.png"
+        }
+    ]
 }

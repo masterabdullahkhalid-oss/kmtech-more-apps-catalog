@@ -1,0 +1,7 @@
+title=Water Sort Puzzle
+description=Relaxing water sort puzzle - pour and sort the colors until every glass matches.
+packageName=com.kmtech.watersort
+playStoreUrl=https://play.google.com/store/apps/details?id=com.kmtech.watersort
+status=production
+featured=false
+enabled=true
